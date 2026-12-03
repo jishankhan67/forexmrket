@@ -1,0 +1,6 @@
+{
+  "name": "FXBuilder Studio — Forex Trading Platform A-to-Z Blueprint",
+  "description": "Complete A-to-Z developer blueprint, interactive architecture explorer, database & API specs, build roadmap, and live trading terminal sandbox for building a Forex trading platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
